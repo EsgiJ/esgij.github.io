@@ -38,3 +38,34 @@ content:
       - name: body
         label: Post
         type: rich-text
+        options:
+          html:
+            keep: [div.video, iframe, figure, figcaption, div.post-note, a.linkbtn]
+            attributes: [allowfullscreen, allow, loading, frameborder]
+          snippets:
+            - label: YouTube video
+              source: |
+                <div class="video"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              format: html
+            - label: Image with caption
+              source: |
+                <figure><img src="/images/blog/FILE_NAME.png" alt="Description"><figcaption>Caption text</figcaption></figure>
+              format: html
+            - label: Note box
+              source: |
+                <div class="post-note"><p><strong>Note:</strong> Your note here.</p></div>
+              format: html
+            - label: Link button (GitHub / itch.io / demo)
+              source: |
+                <p><a class="linkbtn" href="https://github.com/EsgiJ/Luden">View on GitHub</a></p>
+              format: html
+            - label: C++ code block
+              source: |
+                ```cpp
+                // code here
+                ```
+              format: markdown
+            - label: Divider
+              source: |
+                ---
+              format: markdown
