@@ -1,0 +1,36 @@
+# Pages CMS ayarları (https://app.pagescms.org) — tarayıcıdan blog yazmak için.
+media:
+  input: images/blog
+  output: /images/blog
+  extensions: [png, jpg, jpeg, gif, webp, svg]
+
+content:
+  - name: posts
+    label: Blog
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: description
+        label: Short summary (shown in the post list)
+        type: text
+      - name: cover
+        label: Cover image (optional)
+        type: image
+      - name: body
+        label: Post
+        type: rich-text

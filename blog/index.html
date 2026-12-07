@@ -1,0 +1,26 @@
+---
+layout: default
+title: Blog
+description: Notes on engines, gameplay code and game development.
+---
+<h2 class="h2">Blog</h2>
+<p class="blog__intro">Notes on engines, gameplay code and whatever I'm building at the moment.</p>
+
+{% if site.posts.size == 0 %}
+<p class="post__meta">No posts yet.</p>
+{% endif %}
+
+<ul class="postlist">
+  {% for post in site.posts %}
+  <li class="postlist__item">
+    {% if post.cover %}
+    <a class="postlist__cover" href="{{ post.url | relative_url }}"><img src="{{ post.cover | relative_url }}" alt="" loading="lazy"></a>
+    {% endif %}
+    <div class="postlist__text">
+      <h3 class="postlist__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="post__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+      <p class="postlist__excerpt">{{ post.description | default: post.excerpt | strip_html | truncate: 200 }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
