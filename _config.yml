@@ -1,0 +1,31 @@
+# Jekyll ayarları — GitHub Pages bu dosyayı otomatik okur.
+# Mevcut .html sayfalar (index, 3dart, resume) olduğu gibi kopyalanır; sadece blog Jekyll ile üretilir.
+title: Oğuzhan Esgiyusufo
+description: Gameplay programmer. Notes on engines, gameplay code and game development.
+url: https://esgij.github.io
+baseurl: ""
+timezone: Europe/Istanbul
+lang: en
+
+permalink: /blog/:year/:month/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - .pages.yml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

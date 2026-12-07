@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="post__back"><a href="{{ '/blog/' | relative_url }}">&larr; All posts</a></p>
+  <h2 class="h2 post__title">{{ page.title }}</h2>
+  <p class="post__meta">
+    <i class="fa-regular fa-calendar"></i>
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+    {% assign words = content | number_of_words %}
+    <span class="post__dot">·</span> {{ words | divided_by: 200 | at_least: 1 }} min read
+  </p>
+  {% if page.cover %}
+  <figure class="post__cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.title }}"></figure>
+  {% endif %}
+  <div class="post__body">
+    {{ content }}
+  </div>
+  <nav class="post__pager">
+    {% if page.previous %}<a class="pill" href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="pill" href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+  </nav>
+</article>
