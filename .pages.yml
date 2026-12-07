@@ -28,6 +28,10 @@ content:
       - name: description
         label: Short summary (shown in the post list)
         type: text
+      - name: published
+        label: Yayınla (kapalıyken taslak olarak kalır, sitede görünmez)
+        type: boolean
+        default: false
       - name: cover
         label: Cover image (optional)
         type: image
