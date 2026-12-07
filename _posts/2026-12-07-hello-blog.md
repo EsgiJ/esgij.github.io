@@ -1,6 +1,7 @@
 ---
 title: Hello, blog
 date: 2026-12-07
+published: false
 description: A short first post to open the blog. Edit or delete it whenever you like.
 ---
 

@@ -8,7 +8,7 @@ Kişisel portfolyo sitesi: https://esgij.github.io
 1. https://app.pagescms.org adresine git, **Sign in with GitHub** ile giriş yap.
 2. `esgij.github.io` deposunu seç → soldan **Blog** → **Add an entry**.
 3. Başlık, tarih, kısa özet yaz; istersen kapak görseli seç; yazıyı yaz → **Save**.
-4. 1–2 dakika sonra yazı https://esgij.github.io/blog/ adresinde görünür.
+4. **Yayınla** anahtarı kapalıyken yazı taslaktır, sitede görünmez. Hazır olunca anahtarı aç → **Save**; 1–2 dakika sonra yazı https://esgij.github.io/blog/ adresinde görünür.
 
 Yazılar `_posts/` klasöründe `YYYY-AA-GG-baslik.md` olarak durur, görseller `images/blog/` içine yüklenir.
 
